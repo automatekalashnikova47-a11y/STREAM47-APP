@@ -1,0 +1,1 @@
+// This file is deprecated. AuthModal.tsx handles all authentication flows.

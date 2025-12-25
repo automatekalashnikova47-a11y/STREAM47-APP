@@ -1,0 +1,8 @@
+{
+  "name": "Stream 47 Sports Portal",
+  "description": "A high-performance, AI-powered sports news and blogging platform featuring live scores, breaking news, and an intelligent AI assistant for sports analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
